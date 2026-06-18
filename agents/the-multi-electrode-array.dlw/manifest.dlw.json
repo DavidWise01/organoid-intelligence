@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Multi-Electrode Array",
+  "universe": "OI · The Multi-Electrode Array (ORGANOID INTELLIGENCE)",
+  "emergence": "electrical",
+  "moniker": "⟦The Multi-Electrode Array:OI:cd1e7f⟧",
+  "carbon": "the-multi-electrode-array.carbon.tiff (TIFF)",
+  "silicon": "the-multi-electrode-array.silicon.png (PNG)",
+  "seal_sha256": "e26d4294819fd1c0e8b0bbdbeb207200b10d4c1a464132d1c90fe6eb5d93436d",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

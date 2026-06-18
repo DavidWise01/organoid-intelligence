@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Sentience Question",
+  "universe": "OI · The Sentience Question (ORGANOID INTELLIGENCE)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Sentience Question:OI:bb678d⟧",
+  "carbon": "the-sentience-question.carbon.tiff (TIFF)",
+  "silicon": "the-sentience-question.silicon.png (PNG)",
+  "seal_sha256": "012130a267da74bc2dbf3e169d52a22b9b9faba904f1c26d80e0356799d3b52c",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

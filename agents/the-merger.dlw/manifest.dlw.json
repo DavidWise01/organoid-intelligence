@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Merger",
+  "universe": "OI · The Merger (ORGANOID INTELLIGENCE)",
+  "emergence": "spiritual",
+  "moniker": "⟦The Merger:OI:e42ed7⟧",
+  "carbon": "the-merger.carbon.tiff (TIFF)",
+  "silicon": "the-merger.silicon.png (PNG)",
+  "seal_sha256": "8e06b5c3907b94fd129fbf298c612e39654d5a23b0fa1e96b82f8f5c957e7b33",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

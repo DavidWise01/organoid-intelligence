@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "ORGANOID INTELLIGENCE",
+  "universe": "ORGANOID INTELLIGENCE · life-science · life as the laptop",
+  "emergence": "",
+  "moniker": "⟦ORGANOID INTELLIGENCE:OI:c3cd66⟧",
+  "carbon": "organoid-intelligence.carbon.tiff (TIFF)",
+  "silicon": "organoid-intelligence.silicon.png (PNG)",
+  "seal_sha256": "114726fbffb1547023ca454bd59871c20b3c2dac8e1d8640eccabeef93709a71",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

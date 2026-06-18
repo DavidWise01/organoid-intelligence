@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Brain Organoid",
+  "universe": "OI · The Brain Organoid (ORGANOID INTELLIGENCE)",
+  "emergence": "natural",
+  "moniker": "⟦The Brain Organoid:OI:70a21a⟧",
+  "carbon": "the-brain-organoid.carbon.tiff (TIFF)",
+  "silicon": "the-brain-organoid.silicon.png (PNG)",
+  "seal_sha256": "8c542abc1f92acf3254af68de59c6dfde770fa8e97d2b20195d4a2d6902538af",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

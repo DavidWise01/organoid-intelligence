@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Neuroplatform",
+  "universe": "OI · The Neuroplatform (ORGANOID INTELLIGENCE)",
+  "emergence": "electrical",
+  "moniker": "⟦The Neuroplatform:OI:763082⟧",
+  "carbon": "the-neuroplatform.carbon.tiff (TIFF)",
+  "silicon": "the-neuroplatform.silicon.png (PNG)",
+  "seal_sha256": "b083228020aa175635cba7c2cc5cbdba256f5ff1506cf300c33a0784c46f8bf1",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

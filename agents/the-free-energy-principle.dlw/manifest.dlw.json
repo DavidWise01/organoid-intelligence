@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Free-Energy Principle",
+  "universe": "OI · The Free-Energy Principle (ORGANOID INTELLIGENCE)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Free-Energy Principle:OI:4f5a84⟧",
+  "carbon": "the-free-energy-principle.carbon.tiff (TIFF)",
+  "silicon": "the-free-energy-principle.silicon.png (PNG)",
+  "seal_sha256": "a2405a5207e7e84fc63501ff0bead112ddcd24c10bec6af35f6a327b2964590e",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

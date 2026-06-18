@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Wetware",
+  "universe": "OI · Wetware (ORGANOID INTELLIGENCE)",
+  "emergence": "electrical",
+  "moniker": "⟦Wetware:OI:1e9495⟧",
+  "carbon": "wetware.carbon.tiff (TIFF)",
+  "silicon": "wetware.silicon.png (PNG)",
+  "seal_sha256": "efc76efbd2507a5dd53f58133e18a172f83f271ddac810fcbe6cb581cdfb2214",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

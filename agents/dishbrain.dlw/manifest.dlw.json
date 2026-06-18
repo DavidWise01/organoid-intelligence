@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "DishBrain",
+  "universe": "OI · DishBrain (ORGANOID INTELLIGENCE)",
+  "emergence": "electrical",
+  "moniker": "⟦DishBrain:OI:17f061⟧",
+  "carbon": "dishbrain.carbon.tiff (TIFF)",
+  "silicon": "dishbrain.silicon.png (PNG)",
+  "seal_sha256": "b6886938497691249e97c8d9f80aa0d29eaeb55edf067530d6aedb8adce6d36f",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

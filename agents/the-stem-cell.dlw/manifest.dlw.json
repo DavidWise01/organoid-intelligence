@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Stem Cell",
+  "universe": "OI · The Stem Cell (ORGANOID INTELLIGENCE)",
+  "emergence": "natural",
+  "moniker": "⟦The Stem Cell:OI:90d3cc⟧",
+  "carbon": "the-stem-cell.carbon.tiff (TIFF)",
+  "silicon": "the-stem-cell.silicon.png (PNG)",
+  "seal_sha256": "a0aae953ab15d7ecf818f889348dc5de51c5f3da099185a5878c4f8a07ef53fd",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
