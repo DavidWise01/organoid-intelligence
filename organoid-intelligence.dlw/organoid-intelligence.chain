@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 764
 slug  : organoid-intelligence
-seal  : 114726fbffb1547023ca454bd59871c20b3c2dac8e1d8640eccabeef93709a71
-prev  : ea06773b5157c212c365d53b4cd13a42933272f8d72d0f3a83941efa1d98d0b1
-link  : b778b33107b43025bd23e1d4e35f734812a6274f993cc01cf6492aae5ec6d045
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : bcd94bd58bf7ca2184995c0634c784b5b79569a8a08c69f110e065b5f921d838
+prev  : fb33cb5afe3df7b5fcf6cedc42371369260cd69502b201d960734710f7916fff
+link  : 09d0fe67de2727951b5ec75dbfe4fbd19dede0ed8996b453f0e290c5dc32ab03
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
